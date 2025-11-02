@@ -1,0 +1,28 @@
+:root {
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family, inherit);
+  background: #0d1d12;
+}
+
+button {
+  font: inherit;
+}
+
+main {
+  width: 100%;
+}
